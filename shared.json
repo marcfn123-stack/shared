@@ -2483,7 +2483,7 @@
   ],
   "BackendUrl": "https://api.stumblebeast.com",
   "BattlePass": {
-    "PremiumCost": 1200,
+    "PremiumCost": 500,
     "TierCost": 30,
     "Tiers": [
       {
@@ -2495,21 +2495,13 @@
             "TypeInfo": "random"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 3,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
         "Tokens": 50,
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
-            "Amount": 4,
+            "Amount": 1,
             "Type": "SKIN",
             "RewardType": "SKIN",
             "TypeInfo": "random"
@@ -2527,21 +2519,13 @@
             "TypeInfo": "gems"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 1,
-            "Type": "EMOTE",
-            "RewardType": "EMOTE",
-            "TypeInfo": "emote_angry"
-          }
-        ],
         "Tokens": 180,
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
-            "Amount": 100,
+            "Amount": 50,
             "Type": "CURRENCY",
             "RewardType": "CURRENCY",
             "TypeInfo": "gems"
@@ -2554,14 +2538,6 @@
         "FreeReward": [
           {
             "Amount": 1,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 1,
             "Type": "ANIMATION",
             "RewardType": "ANIMATION",
             "TypeInfo": "animation4"
@@ -2571,9 +2547,9 @@
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
-            "Amount": 3,
+            "Amount": 1,
             "Type": "SKIN",
             "RewardType": "SKIN",
             "TypeInfo": "random"
@@ -2586,14 +2562,6 @@
         "FreeReward": [
           {
             "Amount": 1,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 1,
             "Type": "EMOTE",
             "RewardType": "EMOTE",
             "TypeInfo": "emote_skull"
@@ -2603,7 +2571,7 @@
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
             "Amount": 1,
             "Type": "FOOTSTEPS",
@@ -2623,21 +2591,13 @@
             "TypeInfo": "emote_cool"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 3,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
         "Tokens": 730,
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
-            "Amount": 100,
+            "Amount": 50,
             "Type": "CURRENCY",
             "RewardType": "CURRENCY",
             "TypeInfo": "gems"
@@ -2655,19 +2615,11 @@
             "TypeInfo": "gems"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 3,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
         "Tokens": 940,
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
             "Amount": 1,
             "Type": "ANIMATION",
@@ -2682,14 +2634,6 @@
         "FreeReward": [
           {
             "Amount": 1,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 1,
             "Type": "FOOTSTEPS",
             "RewardType": "FOOTSTEPS",
             "TypeInfo": "footsteps_money"
@@ -2699,9 +2643,9 @@
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
-            "Amount": 3,
+            "Amount": 1,
             "Type": "SKIN",
             "RewardType": "SKIN",
             "TypeInfo": "random"
@@ -2719,19 +2663,11 @@
             "TypeInfo": "random"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 4,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
         "Tokens": 1420,
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
             "Amount": 1,
             "Type": "EMOTE",
@@ -2746,14 +2682,6 @@
         "FreeReward": [
           {
             "Amount": 1,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 1,
             "Type": "FOOTSTEPS",
             "RewardType": "FOOTSTEPS",
             "TypeInfo": "footsteps_skull"
@@ -2763,9 +2691,9 @@
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
-            "Amount": 3,
+            "Amount": 1,
             "Type": "SKIN",
             "RewardType": "SKIN",
             "TypeInfo": "random"
@@ -2783,19 +2711,11 @@
             "TypeInfo": "footsteps_haha"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 3,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
         "Tokens": 1980,
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
             "Amount": 1,
             "Type": "ANIMATION",
@@ -2815,19 +2735,11 @@
             "TypeInfo": "gems"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 3,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
         "Tokens": 2290,
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
             "Amount": 1,
             "Type": "EMOTE",
@@ -2841,14 +2753,6 @@
       {
         "FreeReward": [
           {
-            "Amount": 1,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
-        "PremiumReward": [
-          {
             "Amount": 100,
             "Type": "CURRENCY",
             "RewardType": "CURRENCY",
@@ -2859,9 +2763,9 @@
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
-            "Amount": 3,
+            "Amount": 1,
             "Type": "SKIN",
             "RewardType": "SKIN",
             "TypeInfo": "random"
@@ -2879,21 +2783,13 @@
             "TypeInfo": "animation5"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 100,
-            "Type": "CURRENCY",
-            "RewardType": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
         "Tokens": 2970,
         "OverrideIndex": 0
       },
       {
-        "PremiumReward": [
+        "FreeReward": [
           {
-            "Amount": 3,
+            "Amount": 1,
             "Type": "SKIN",
             "RewardType": "SKIN",
             "TypeInfo": "random"
@@ -2911,14 +2807,6 @@
             "TypeInfo": "emote_thumb"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "RewardType": "CURRENCY",
-            "TypeInfo": "dust"
-          }
-        ],
         "Tokens": 3340,
         "OverrideIndex": 0
       },
@@ -2931,14 +2819,6 @@
             "TypeInfo": "animation2"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 3,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
         "Tokens": 3530,
         "OverrideIndex": 0
       },
@@ -2946,14 +2826,6 @@
         "FreeReward": [
           {
             "Amount": 3,
-            "Type": "SKIN",
-            "RewardType": "SKIN",
-            "TypeInfo": "random"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 4,
             "Type": "SKIN",
             "RewardType": "SKIN",
             "TypeInfo": "random"
@@ -2969,14 +2841,6 @@
             "Type": "ANIMATION",
             "RewardType": "ANIMATION",
             "TypeInfo": "animation7"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 1,
-            "Type": "EMOTE",
-            "RewardType": "EMOTE",
-            "TypeInfo": "emote_punch"
           }
         ],
         "Tokens": 3930,
