@@ -222690,6 +222690,23 @@
         ],
         "Category": "OFFERS",
         "Priority": 20
+      },
+      {
+        "Id": "token_wheel",
+        "Name": "Token Wheel",
+        "ShopItemHeader": "TOKEN_WHEEL",
+        "ShopItemDescription": "Gira la ruleta de tokens (usa 50 dust)",
+        "rewards": [
+          {
+            "type": "TOKEN_WHEEL"
+          }
+        ],
+        "Price": {
+          "currency": "dust",
+          "amount": 50
+        },
+        "Category": "OFFERS",
+        "Priority": 15
       }
     ],
     "Gachas": [
